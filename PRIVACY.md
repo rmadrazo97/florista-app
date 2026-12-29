@@ -15,6 +15,8 @@ To make a design, the app sends these to our server, and only after you have all
 
 Our server passes them to Anthropic, whose AI finds the flowers and writes the ideas and the steps, and to OpenAI, whose AI makes the pictures. When OpenAI fails, Google makes the pictures and gets what OpenAI would have. None of them learns who sent something, and none trains its AI with it.
 
+These three, and Cloudflare, where our server runs, get your data only to do this work for us. Their terms with us oblige them to protect it at least as this page describes.
+
 Please leave people out of your photos. We don't need them.
 
 ## How long they are kept
@@ -24,29 +26,37 @@ Please leave people out of your photos. We don't need them.
 - **Anthropic** keeps it for up to 30 days, for the same reason. [Anthropic's page](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-your-organizations-data)
 - **OpenAI** keeps it for up to 30 days, for the same reason. [OpenAI's page](https://developers.openai.com/api/docs/guides/your-data)
 
-They may keep something longer when the law asks for it, or when their checks find something forbidden. Our server runs at Cloudflare.
+They may keep something longer when the law asks for it, or when their checks find something forbidden.
 
 ## Counting your designs
 
-One design is free, and packs bring more. To count them, the app shows our server a proof from the App Store that your copy is genuine and what you bought. From it we keep a scrambled number and how many designs were used. We can't turn it back into your name, your email address or your Apple Account. We keep it for as long as the count matters; for the free design, that is for as long as Florista exists.
+Arrangements need a plan. A plan starts with free days that bring 2 designs, then brings a number of designs every week or every 30 days. Packs add designs that don't expire.
+
+To count them, the app shows our server proofs from the App Store: that your copy is genuine, and of your plan and your packs. Looking at your photos needs the first of these too. From the proofs we make scrambled numbers: one for your copy, one for each round of a plan, one for the free days and one for each pack. With each we keep which designs and looks were counted, as numbers that the app or our server made up. We can't turn these numbers back into your name, your email address or your Apple Account.
+
+- The counts for a plan's rounds, for the free days and for packs stay for as long as Florista exists, so that no design is used twice, also not from a second phone or after installing again. The free days are no exception: Apple gives them once for each Apple Account, and their designs are counted under one number for good.
+- How many designs and looks at photos you asked for in one day, and how many failed designs came back to you, is deleted two days later.
+- While a design is being made, it lies on our server beside the number it was counted against. Both go when the design is deleted, as said above.
 
 As with anything sent over the internet, your network address is visible to the servers that receive it. We use it for a moment to stop floods of requests, and don't save it with your design.
 
 ## Counting how the app is used
 
-The app tells us how far people get in it, so that we know what to improve: that it was opened, which of its parts were used for the first time, how often some of them are used in all, that an offer was seen and a purchase started or completed, and in which weeks it was used. With it go the day, the week the app was first opened, the app's version, the kind of device, and the region and language set on it. There is no name, no account and no number for you, your device or your visit. Our server adds this to totals and keeps only those. It is not used for ads or tracking, and not sold. To turn it off, switch off "Count how the app is used" in the app's settings.
+The app tells us how far people get in it, so that we know what to improve: that it was opened, which of its parts were used for the first time, how often some of them are used in all, that an offer was seen and a purchase or free days started or completed, and in which weeks it was used. With it go the day, the week the app was first opened, the app's version, the kind of device, and the region and language set on it. There is no name, no account and no number for you, your device or your visit. Our server adds this to totals and keeps only those. It is not used for ads or tracking, and not sold. To turn it off, switch off "Count how the app is used" in the app's settings.
 
 ## What stays on your phone
 
 Your designs, the pictures and the photo of your finished arrangement. Deleting a design or the app deletes them. Reminders about the water are set on your phone, and nobody else hears of them.
 
-## If you buy designs
+## If you subscribe or buy a pack
 
-Apple handles the payment. We don't get your name, your email address or your card.
+Apple handles the payment, the free days and the renewal. We don't get your name, your email address or your card.
+
+A plan renews by itself until you cancel it. You cancel under the gear in Florista, "Manage subscription", or in the Settings app: tap your name, then Subscriptions. Do it at least 24 hours before the free days or the paid time end. A pack is paid once.
 
 ## Your choices
 
-- You can say no to Anthropic, OpenAI and Google, also later in the app's settings. Then no new designs can be made, but the ones you have stay.
+- You can say no to Anthropic, OpenAI and Google, also later in the app's settings. Then no new designs can be made, but the ones you have stay. A plan goes on until you cancel it.
 - You can take back the camera and the notifications in the Settings app at any time.
 - You can ask us what we have or to delete it. We can't look it up by your name, because we don't have it.
 
@@ -60,4 +70,4 @@ Write to [acloudbrew@proton.me](mailto:acloudbrew@proton.me). This app is made b
 
 ---
 
-ACLOUDBREW STUDIOS LLC. Last changed 28 December 2026
+ACLOUDBREW STUDIOS LLC. Last changed 29 December 2026
