@@ -35,6 +35,7 @@ To count them, the app shows our server proofs from the App Store: that your cop
 
 - The counts for a plan's rounds, for the free days and for packs stay for as long as Florista exists, so that no design is used twice, also not from a second phone or after installing again. The free days are no exception: Apple gives them once for each Apple Account, and their designs are counted under one number for good.
 - How many designs and looks at photos you asked for in one day, and how many failed designs came back to you, is deleted two days later.
+- How often something was asked for that isn't for this app, and how many reports you sent in one day. The day's counts are deleted two days later. The count in all stays, because whoever keeps asking gets no new arrangements. We never keep what it was.
 - While a design is being made, it lies on our server beside the number it was counted against. Both go when the design is deleted, as said above.
 
 As with anything sent over the internet, your network address is visible to the servers that receive it. We use it for a moment to stop floods of requests, and don't save it with your design.
@@ -69,7 +70,9 @@ We follow the child privacy laws, such as COPPA in the United States, and don't 
 
 The pictures and the steps are made by AI, not by a person, and can be wrong. Don't rely on them to tell whether a plant is poisonous. If you are under 18, let an adult help with knives and with anything that costs money.
 
-What is asked for is checked first, and Florista makes nothing but flower arrangements. If you see something that shouldn't be there, tap "Report a problem" in the app. It opens an email to us.
+Your photos, your list and your wish are checked by AI before anything is made, and Florista makes nothing but flower arrangements. A photo that shows a person, or something that isn't for this app, is refused, and the app deletes its copy. Each picture is checked again before you see it. Whoever keeps asking for something else gets no new arrangements.
+
+If you see something that shouldn't be there, tap "Report a problem" in the app and send the report. It holds the reason you choose, your words if you add any, the picture if you leave it in, and the scrambled number for your copy. It reaches us as an email through Cloudflare. We keep it until the problem is solved, and use it only for that.
 
 ## Questions
 
