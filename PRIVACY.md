@@ -13,17 +13,16 @@ To make a design, the app sends these to our server, and only after you have all
 - what you wrote under "Anything else?"
 - the picture you chose from the four, to make the steps
 
-Our server passes them to Anthropic, whose AI finds the flowers and writes the ideas and the steps, and to OpenAI, whose AI makes the pictures. When OpenAI fails, Google makes the pictures and gets what OpenAI would have. None of them learns who sent something, and none trains its AI with it.
+Our server passes them to Anthropic, whose AI finds the flowers and writes the ideas and the steps, and to OpenAI, whose AI makes the pictures. Neither learns who sent something, and neither trains its AI with it.
 
-These three, and Cloudflare, where our server runs, get your data only to do this work for us. Their terms with us oblige them to protect it at least as this page describes.
+These two, and Cloudflare, where our server runs, get your data only to do this work for us. Their terms with us oblige them to protect it at least as this page describes.
 
 Please leave people out of your photos. We don't need them.
 
 ## How long they are kept
 
 - **Our server** deletes the photos as soon as the four arrangements are made. It deletes the rest once your phone has the finished design, or after 7 days if you don't finish it.
-- **Google** keeps what it receives and answers for 55 days, to find misuse. [Google's page](https://ai.google.dev/gemini-api/docs/usage-policies)
-- **Anthropic** keeps it for up to 30 days, for the same reason. [Anthropic's page](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-your-organizations-data)
+- **Anthropic** keeps it for up to 30 days, to find misuse. [Anthropic's page](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-your-organizations-data)
 - **OpenAI** keeps it for up to 30 days, for the same reason. [OpenAI's page](https://developers.openai.com/api/docs/guides/your-data)
 
 They may keep something longer when the law asks for it, or when their checks find something forbidden.
@@ -56,13 +55,21 @@ A plan renews by itself until you cancel it. You cancel under the gear in Floris
 
 ## Your choices
 
-- You can say no to Anthropic, OpenAI and Google, also later in the app's settings. Then no new designs can be made, but the ones you have stay. A plan goes on until you cancel it.
+- You can say no to Anthropic and OpenAI, also later in the app's settings. Then no new designs can be made, but the ones you have stay. A plan goes on until you cancel it.
 - You can take back the camera and the notifications in the Settings app at any time.
 - You can ask us what we have or to delete it. We can't look it up by your name, because we don't have it.
 
 ## Age
 
-Florista is for people aged 18 and over.
+New arrangements are for people aged 13 and over. Before the first photo or list is sent, the app asks how old you are. The answer stays on your phone, and nobody under 13 can send anything to the AI. The example works for everybody.
+
+We follow the child privacy laws, such as COPPA in the United States, and don't knowingly collect anything from children under 13. If you think a child has sent us something, write to us and we delete what we still have.
+
+## AI, and how we keep it safe
+
+The pictures and the steps are made by AI, not by a person, and can be wrong. Don't rely on them to tell whether a plant is poisonous. If you are under 18, let an adult help with knives and with anything that costs money.
+
+What is asked for is checked first, and Florista makes nothing but flower arrangements. If you see something that shouldn't be there, tap "Report a problem" in the app. It opens an email to us.
 
 ## Questions
 
@@ -70,4 +77,4 @@ Write to [acloudbrew@proton.me](mailto:acloudbrew@proton.me). This app is made b
 
 ---
 
-ACLOUDBREW STUDIOS LLC. Last changed 29 December 2026
+ACLOUDBREW STUDIOS LLC. Last changed 30 December 2026
